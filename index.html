@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subham Chakraborty — AI/ML Engineer · Biomedical Imaging</title>
+    <meta name="description" content="Subham Chakraborty is an AI/ML engineer working on computer vision and machine learning for medical images — brain MRI radiomics, stroke CT, CT angiography and maternal ultrasound. M.S. (Research), IIT Madras; AI/ML Engineer at TANUH, IISc." />
+    <meta name="author" content="Subham Chakraborty" />
+    <meta name="keywords" content="Subham Chakraborty, AI/ML engineer, medical image analysis, computer vision, biomedical imaging, radiomics, glioma, MRI, healthcare AI, IIT Madras, IISc, TANUH" />
+    <meta name="theme-color" content="#F6F5F1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#04122D" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Subham Chakraborty — AI/ML Engineer · Biomedical Imaging" />
+    <meta property="og:description" content="Computer vision and machine learning for medical images. M.S. (Research), IIT Madras · AI/ML Engineer, TANUH, IISc." />
+    <meta property="og:image" content="og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" />
+    <link rel="preload" as="image" href="images/photo-tanuh-800.webp" imagesrcset="images/photo-tanuh-480.webp 480w, images/photo-tanuh-800.webp 800w" imagesizes="(min-width: 1024px) 270px, 46vw" fetchpriority="high" />
+
+    <script>
+      // Apply the saved / system theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = t;
+        } catch (e) { document.documentElement.dataset.theme = 'light'; }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Subham Chakraborty",
+        "jobTitle": "AI/ML Engineer",
+        "worksFor": { "@type": "Organization", "name": "TANUH, Indian Institute of Science" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Madras" },
+          { "@type": "CollegeOrUniversity", "name": "MCKV Institute of Engineering" }
+        ],
+        "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+        "knowsAbout": ["Medical image analysis", "Computer vision", "Machine learning", "Radiomics", "MRI", "Explainable AI", "Healthcare AI"],
+        "sameAs": ["https://www.linkedin.com/in/subham-chakraborty-2b1479138/", "https://github.com/Subhamnation"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding:2rem;font-family:sans-serif">Subham Chakraborty — AI/ML Engineer (Computer Vision, Biomedical Imaging). Email: subhamnation123@gmail.com · <a href="docs/Subham_Chakraborty_Resume.pdf">Resume (PDF)</a></p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
